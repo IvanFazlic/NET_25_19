@@ -60,3 +60,4 @@ exports.getOglasByElektronskaPosta = (elektronskaposta,dugme) =>{
 exports.getOglas = (id) => {
     return this.sviOglasi().find(x => x.id == id);
 }
+// napomena
