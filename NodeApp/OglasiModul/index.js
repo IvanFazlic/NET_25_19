@@ -61,3 +61,5 @@ exports.getOglas = (id) => {
     return this.sviOglasi().find(x => x.id == id);
 }
 // napomena
+
+// kasnije pogledati
