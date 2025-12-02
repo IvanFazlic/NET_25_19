@@ -254,3 +254,5 @@ app.get("/deleteoglas/:id",(req,res)=>{
 
 app.listen(port,()=>{console.log(`klijent na portu ${port}`)});
 // sitna ispravka
+
+// ocistiti
