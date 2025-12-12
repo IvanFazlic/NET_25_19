@@ -282,3 +282,5 @@ app.listen(port,()=>{console.log(`klijent na portu ${port}`)});
 // kasnije pogledati
 
 // ostavljeno namjerno
+
+// kasnije pogledati
