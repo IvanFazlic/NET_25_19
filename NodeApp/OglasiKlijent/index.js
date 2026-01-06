@@ -300,3 +300,5 @@ app.listen(port,()=>{console.log(`klijent na portu ${port}`)});
 // ocistiti
 
 // provjera
+
+// kasnije pogledati
