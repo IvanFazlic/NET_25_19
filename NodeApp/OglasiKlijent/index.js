@@ -308,3 +308,5 @@ app.listen(port,()=>{console.log(`klijent na portu ${port}`)});
 // komentar
 
 // ostavljeno namjerno
+
+// sitna ispravka
