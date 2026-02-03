@@ -97,3 +97,5 @@ exports.getOglas = (id) => {
 // provjera
 
 // napomena
+
+// ocistiti
