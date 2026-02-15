@@ -99,3 +99,5 @@ exports.getOglas = (id) => {
 // napomena
 
 // ocistiti
+
+// komentar
