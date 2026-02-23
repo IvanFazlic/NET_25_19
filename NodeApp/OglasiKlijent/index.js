@@ -352,3 +352,5 @@ app.listen(port,()=>{console.log(`klijent na portu ${port}`)});
 // ocistiti
 
 // ocistiti
+
+// sitna ispravka
