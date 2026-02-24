@@ -111,3 +111,5 @@ exports.getOglas = (id) => {
 // napomena
 
 // srediti kasnije
+
+// napomena
