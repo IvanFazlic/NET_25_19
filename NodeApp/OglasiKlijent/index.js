@@ -374,3 +374,5 @@ app.listen(port,()=>{console.log(`klijent na portu ${port}`)});
 // komentar
 
 // provjera
+
+// provjera
