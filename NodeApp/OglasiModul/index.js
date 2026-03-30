@@ -127,3 +127,5 @@ exports.getOglas = (id) => {
 // komentar
 
 // provjera
+
+// srediti kasnije
