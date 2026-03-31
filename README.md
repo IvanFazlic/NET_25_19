@@ -257,3 +257,5 @@ API built in Node.js and XML. One of my first git projects.
 <!-- kasnije srediti -->
 
 <!-- ostavljeno za kasnije -->
+
+<!-- kasnije srediti -->
