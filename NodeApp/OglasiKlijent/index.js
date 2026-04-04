@@ -400,3 +400,5 @@ app.listen(port,()=>{console.log(`klijent na portu ${port}`)});
 // komentar
 
 // ocistiti
+
+// ocistiti
