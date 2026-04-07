@@ -135,3 +135,5 @@ exports.getOglas = (id) => {
 // srediti kasnije
 
 // sitna ispravka
+
+// komentar
