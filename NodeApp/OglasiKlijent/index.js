@@ -404,3 +404,5 @@ app.listen(port,()=>{console.log(`klijent na portu ${port}`)});
 // ocistiti
 
 // ostavljeno namjerno
+
+// ocistiti
