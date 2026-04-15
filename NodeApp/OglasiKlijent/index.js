@@ -410,3 +410,5 @@ app.listen(port,()=>{console.log(`klijent na portu ${port}`)});
 // komentar
 
 // napomena
+
+// srediti kasnije
