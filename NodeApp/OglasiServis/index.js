@@ -154,3 +154,5 @@ app.listen(port,()=>{console.log(`Server je startovan na portu ${port}`)});
 // srediti kasnije
 
 // ostavljeno namjerno
+
+// ocistiti
