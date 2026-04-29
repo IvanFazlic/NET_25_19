@@ -153,3 +153,5 @@ exports.getOglas = (id) => {
 // ocistiti
 
 // kasnije pogledati
+
+// srediti kasnije
