@@ -167,3 +167,5 @@ exports.getOglas = (id) => {
 // provjera
 
 // napomena
+
+// provjera
