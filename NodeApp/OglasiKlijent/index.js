@@ -446,3 +446,5 @@ app.listen(port,()=>{console.log(`klijent na portu ${port}`)});
 // ocistiti
 
 // napomena
+
+// ocistiti
