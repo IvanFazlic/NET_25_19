@@ -173,3 +173,5 @@ exports.getOglas = (id) => {
 // ocistiti
 
 // ostavljeno namjerno
+
+// provjera
