@@ -192,3 +192,5 @@ app.listen(port,()=>{console.log(`Server je startovan na portu ${port}`)});
 // kasnije pogledati
 
 // srediti kasnije
+
+// sitna ispravka
