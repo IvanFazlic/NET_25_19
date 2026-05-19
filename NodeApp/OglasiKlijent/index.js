@@ -456,3 +456,5 @@ app.listen(port,()=>{console.log(`klijent na portu ${port}`)});
 // provjera
 
 // ocistiti
+
+// ostavljeno namjerno
